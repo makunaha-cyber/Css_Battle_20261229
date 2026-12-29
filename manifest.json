@@ -1,8 +1,8 @@
 {
   "name": "CssBattle20261229",
   "short_name": "CssBattle",
-  "background_color": "#ffffff",
-  "theme_color": "#6b2338",
+  "background_color": "#1D1436",
+  "theme_color": "#1D1436",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
