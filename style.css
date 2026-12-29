@@ -1,0 +1,45 @@
+body {
+      background: #1D1436;
+    }
+
+    .green {
+      position: absolute;
+      inset: 0;
+      margin: auto;
+      /* 上の３行は真ん中に置く３点セット */
+      width: 172px;
+      height: 172px;
+      border: 24px solid #61E8C4;
+      border-radius: 50%;
+      border-top-color: #1D1436;
+      transform: rotate(45deg);
+      animation: spin 3s linear infinite;
+    }
+    .white {
+      position: absolute;
+      inset: 0;
+      margin: auto;
+      border: 24px solid #F7F4FF;
+      width:100px;
+      height:100px;
+      border-radius: 50%;
+      border-top-color: #1D1436;
+      transform: rotate(225deg);
+    }
+    .red {
+      position: absolute;
+      inset: 0;
+      margin: auto;
+      border: 24px solid #CB6182;
+      width:28px;
+      height:28px;
+      border-radius: 50%;
+      border-top-color: #1D1436;
+      transform: rotate(45deg);
+      animation: spin 1s linear infinite;
+    }
+@keyframes spin {
+  to {
+    transform: rotate(405deg);
+  }
+}
